@@ -34,6 +34,7 @@ print("True / True =", a / a)
 ```
 
 ## Output
+```
 Boolean Expressions:
 True and False = False
 True or False = True
@@ -46,5 +47,6 @@ True + True = 2
 True - False = 1
 True * False = 0
 True / True = 1.0
+```
 ## Result
 The Python program was successfully executed and evaluated Boolean and arithmetic expressions involving True and False, displaying the correct results using logical and arithmetic operators.
