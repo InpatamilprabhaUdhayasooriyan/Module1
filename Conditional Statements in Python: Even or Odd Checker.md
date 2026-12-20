@@ -24,6 +24,7 @@ else:
 
 
 ## Output
+```
 Output 1:
 Enter a number: 8
 The number is Even
@@ -31,6 +32,7 @@ The number is Even
 Output 2:
 Enter a number: 7
 The number is Odd
+```
 
 ## Result
 The Python program successfully checks whether the given number is even or odd using if...else statements.
