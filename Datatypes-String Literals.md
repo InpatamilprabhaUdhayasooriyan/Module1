@@ -15,8 +15,9 @@ print("Entered string:", s
 ```
 
 ## Output
+```
 Enter a string: Hello World
 Entered string: Hello World
-
+```
 ## Result
 The Python program was successfully executed, and the string entered by the user was displayed.
