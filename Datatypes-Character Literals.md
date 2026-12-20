@@ -13,8 +13,9 @@ print('T')
 print('a')
 ```
 ## Output
+```
 T
 a
-
+```
 ## Result
 The Python program was successfully executed, and the characters 'T' and 'a' were displayed using character literals.
