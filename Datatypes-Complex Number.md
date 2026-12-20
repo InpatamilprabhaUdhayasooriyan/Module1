@@ -23,11 +23,12 @@ print("Real Part:", c.real)
 print("Imaginary Part:", c.imag)
 ```
 ## Output
+```
 Enter the real part: 5
 Enter the imaginary part: 3
 Complex Number: (5+3j)
 Real Part: 5.0
 Imaginary Part: 3.0
-
+```
 ## Result
 The Python program was successfully executed, and the complex number along with its real and imaginary parts was displayed.
